@@ -2,6 +2,8 @@
 
 [Issues filed on MDN Web Docs](https://github.com/mdn/content/issues) related to pages attached to technologies developed by W3C. [![RSS feed for W3C-relevant issues](https://www.w3.org/QA/2007/04/feed_icon)]([object Object].rss)
 
+* [\[css-typed-om-2\] CSSImageValue: gradients don't become CSSImageValue in any browser](https://github.com/mdn/content/issues/46893) (2026-12-07T05:18:09Z)
+  
 * [\[gamepad, gamepad-extensions\] \[WebAPI\] Deprecate nonstandard gamepad attributes](https://github.com/mdn/content/issues/46660) (2026-11-23T11:59:48Z)
   
 * [\[uievents\] \[WebAPI\] Pages don't receive Mouse 4](https://github.com/mdn/content/issues/46655) (2026-11-23T11:59:16Z)
@@ -15,8 +17,6 @@
 * [\[css-backgrounds-4\] Rethink description comment format in CSS syntax boxes](https://github.com/mdn/content/issues/40500) (2025-07-22T09:16:06Z)
   
 * [\[SVG11\] SVG examples should be written in proper XML syntax](https://github.com/mdn/content/issues/37761) (2025-01-22T23:39:56Z)
-  
-* [\[CSS21, css-display-3\] CSS+JS Accessibility best practices - hidden things section - is not promoting best practices](https://github.com/mdn/content/issues/37524) (2025-01-06T15:29:04Z)
   
 * [\[html, wai-aria-1.2\] All \`ElementInternals\` docs for \`ARIAMixin\` properties are incorrect](https://github.com/mdn/content/issues/36508) (2024-10-26T03:40:30Z)
   
