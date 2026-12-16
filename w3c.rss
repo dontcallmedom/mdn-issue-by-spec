@@ -4,10 +4,45 @@
         <title>W3C-relevant MDN issues</title>
         <link>https://dontcallmedom.github.io/mdn-issue-by-spec/w3c.rss</link>
         <description>Issue filed on MDN Web Docs related to pages attached to technologies developed by W3C</description>
-        <lastBuildDate>Wed, 09 Dec 2026 16:48:40 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 11:34:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[[clipboard-apis] Async clipboard writing methods ought to mention user gestures]]></title>
+            <link>https://github.com/mdn/content/issues/47065</link>
+            <guid>https://github.com/mdn/content/issues/47065</guid>
+            <pubDate>Wed, 16 Dec 2026 11:34:56 GMT</pubDate>
+            <content:encoded><![CDATA[<h3 dir="auto">MDN URL</h3>
+<p dir="auto"><a href="https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/write" rel="nofollow">https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/write</a></p>
+<h3 dir="auto">What specific section or headline is this issue about?</h3>
+<p dir="auto">I don't think there is one. Maybe there should be new one?</p>
+<h3 dir="auto">What information was incorrect, unhelpful, or incomplete?</h3>
+<p dir="auto"><a href="https://w3c.github.io/clipboard-apis/#check-clipboard-write-permission" rel="nofollow">By specification</a>, writing to the clipboard can only take place within the context of a user gesture (or with a special permission granted). The page and the <a href="https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText" rel="nofollow"><code class="notranslate">writeText()</code></a> page don't discuss this limitation.</p>
+<h3 dir="auto">What did you expect to see?</h3>
+<p dir="auto">Some discussion of user activations or user gestures and how browsers have discretion to determine what a qualifying user gesture is and the lifetime of that gesture.</p>
+<h3 dir="auto">Do you have any supporting links, references, or citations?</h3>
+<p dir="auto">This seems to cause developer confusion about the availability of the API:</p>
+<ul dir="auto">
+<li><a href="https://bugs.webkit.org/show_bug.cgi?id=222262" rel="nofollow">https://bugs.webkit.org/show_bug.cgi?id=222262</a></li>
+<li>The "Safari (WebKit) treats user activation differently than Chromium" warning in <a href="https://web.dev/articles/async-clipboard" rel="nofollow">"Unblocking clipboard access" on web.dev</a></li>
+<li><a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="2784708658" data-permission-text="Title is private" data-url="https://github.com/mdn/browser-compat-data/issues/25640" data-hovercard-type="issue" data-hovercard-url="/mdn/browser-compat-data/issues/25640/hovercard" href="https://github.com/mdn/browser-compat-data/issues/25640">mdn/browser-compat-data#25640</a>.</li>
+</ul>
+<h3 dir="auto">Do you have anything more you want to share?</h3>
+<p dir="auto"><em>No response</em></p>
+<h3 dir="auto">MDN metadata</h3>
+
+<details>
+<summary>Page report details</summary>
+<ul dir="auto">
+<li>Folder: <code class="notranslate">en-us/web/api/clipboard/write</code></li>
+<li>MDN URL: <a href="https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/write" rel="nofollow">https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/write</a></li>
+<li>GitHub URL: <a href="https://github.com/mdn/content/blob/main/files/en-us/web/api/clipboard/write/index.md">https://github.com/mdn/content/blob/main/files/en-us/web/api/clipboard/write/index.md</a></li>
+<li>Last commit: <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/mdn/content/commit/4acc43a772dcd147cc64df2d384b139f7ef0937c/hovercard" href="https://github.com/mdn/content/commit/4acc43a772dcd147cc64df2d384b139f7ef0937c"><tt>4acc43a</tt></a></li>
+<li>Document last modified: 2026-12-07T23:40:04.000Z</li>
+</ul>
+</details>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[CSP3] CSPViolationReport: disposition lists "reporting" instead of "report", and one example has age as a string]]></title>
             <link>https://github.com/mdn/content/issues/46962</link>
@@ -279,7 +314,7 @@ CSSStyleValue.parse(&quot;background-image&quot;, &quot;linear-gradient(red, blu
 <h3 dir="auto">Do you have any supporting links, references, or citations?</h3>
 <p dir="auto"><em>No response</em></p>
 <h3 dir="auto">Do you have anything more you want to share?</h3>
-<a target="_blank" rel="noopener noreferrer" href="https://private-user-images.githubusercontent.com/495429/568506780-11ec2595-308d-4a1a-9a0b-56fe1ae2d9c2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTczOTI2NjUsIm5iZiI6MTc5NzM5MjM2NSwicGF0aCI6Ii80OTU0MjkvNTY4NTA2NzgwLTExZWMyNTk1LTMwOGQtNGExYS05YTBiLTU2ZmUxYWUyZDljMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIxNlQwMzM5MjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZjg2NjVkYzc2YWNiYmRiNmI2Mjg2OGRiZmQ0N2JkYTA4ZmE5YTMwNzgxNzFjODZlMTNiMmU0NDgyZmMyNDA1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.1teWLBM75FG6KhKzqrsW5aijWdArENVSNfD9qBKt_yQ"><img width="898" height="85" alt="Image" src="https://private-user-images.githubusercontent.com/495429/568506780-11ec2595-308d-4a1a-9a0b-56fe1ae2d9c2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTczOTI2NjUsIm5iZiI6MTc5NzM5MjM2NSwicGF0aCI6Ii80OTU0MjkvNTY4NTA2NzgwLTExZWMyNTk1LTMwOGQtNGExYS05YTBiLTU2ZmUxYWUyZDljMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIxNlQwMzM5MjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZjg2NjVkYzc2YWNiYmRiNmI2Mjg2OGRiZmQ0N2JkYTA4ZmE5YTMwNzgxNzFjODZlMTNiMmU0NDgyZmMyNDA1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.1teWLBM75FG6KhKzqrsW5aijWdArENVSNfD9qBKt_yQ" style="max-width: 100%; height: auto; max-height: 85px;; aspect-ratio: 898 / 85; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a>]]></content:encoded>
+<a target="_blank" rel="noopener noreferrer" href="https://private-user-images.githubusercontent.com/495429/568506780-11ec2595-308d-4a1a-9a0b-56fe1ae2d9c2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc0MzMwNzMsIm5iZiI6MTc5NzQzMjc3MywicGF0aCI6Ii80OTU0MjkvNTY4NTA2NzgwLTExZWMyNTk1LTMwOGQtNGExYS05YTBiLTU2ZmUxYWUyZDljMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIxNlQxNDUyNTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYjNiMTdjNzY3YjhkMzY2ZTlkNmRmODQ1NjA5YzY2ZTJmNzgzMGQ5MjhiOTIzMTg3ZmUzN2U1NTE0Y2RjODVmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.ZR2Rf9caJY99CS7maib0jDdRin7jVj8eWkJn1Wh3UwU"><img width="898" height="85" alt="Image" src="https://private-user-images.githubusercontent.com/495429/568506780-11ec2595-308d-4a1a-9a0b-56fe1ae2d9c2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc0MzMwNzMsIm5iZiI6MTc5NzQzMjc3MywicGF0aCI6Ii80OTU0MjkvNTY4NTA2NzgwLTExZWMyNTk1LTMwOGQtNGExYS05YTBiLTU2ZmUxYWUyZDljMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIxNlQxNDUyNTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYjNiMTdjNzY3YjhkMzY2ZTlkNmRmODQ1NjA5YzY2ZTJmNzgzMGQ5MjhiOTIzMTg3ZmUzN2U1NTE0Y2RjODVmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.ZR2Rf9caJY99CS7maib0jDdRin7jVj8eWkJn1Wh3UwU" style="max-width: 100%; height: auto; max-height: 85px;; aspect-ratio: 898 / 85; background-color: var(--bgColor-muted); border-radius: 6px" class="js-gh-image-fallback"></a>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[[css-backgrounds-4] Rethink description comment format in CSS syntax boxes]]></title>

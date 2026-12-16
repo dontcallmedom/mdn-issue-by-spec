@@ -2,6 +2,8 @@
 
 [Issues filed on MDN Web Docs](https://github.com/mdn/content/issues) related to pages attached to technologies developed by W3C. [![RSS feed for W3C-relevant issues](https://www.w3.org/QA/2007/04/feed_icon)]([object Object].rss)
 
+* [\[clipboard-apis\] Async clipboard writing methods ought to mention user gestures](https://github.com/mdn/content/issues/47065) (2026-12-16T11:34:56Z)
+  
 * [\[CSP3\] CSPViolationReport: disposition lists "reporting" instead of "report", and one example has age as a string](https://github.com/mdn/content/issues/46962) (2026-12-09T16:48:40Z)
   
 * [\[css-typed-om-2\] CSSImageValue: gradients don't become CSSImageValue in any browser](https://github.com/mdn/content/issues/46893) (2026-12-07T05:18:09Z)
