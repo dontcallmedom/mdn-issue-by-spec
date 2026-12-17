@@ -4,10 +4,41 @@
         <title>WHATWG HTML Workstream-relevant MDN issues</title>
         <link>https://dontcallmedom.github.io/mdn-issue-by-spec/whatwg_html_workstream.rss</link>
         <description>Issue filed on MDN Web Docs related to pages attached to technologies developed by WHATWG HTML Workstream</description>
-        <lastBuildDate>Sun, 18 Oct 2026 09:31:34 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 20:16:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[[html] Document globalLinearHDRHeadroom on 2D canvas contexts]]></title>
+            <link>https://github.com/mdn/content/issues/47079</link>
+            <guid>https://github.com/mdn/content/issues/47079</guid>
+            <pubDate>Thu, 17 Dec 2026 20:16:43 GMT</pubDate>
+            <content:encoded><![CDATA[<h3 dir="auto">MDN URL</h3>
+<p dir="auto"><a href="https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D" rel="nofollow">https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D</a></p>
+<h3 dir="auto">What specific section or headline is this issue about?</h3>
+<p dir="auto"><code class="notranslate">CanvasCompositing</code> (<code class="notranslate">CanvasRenderingContext2D</code> and <code class="notranslate">OffscreenCanvasRenderingContext2D</code>)</p>
+<h3 dir="auto">What information was incorrect, unhelpful, or incomplete?</h3>
+<p dir="auto">New feature being added to the HTML Standard.</p>
+<h3 dir="auto">What did you expect to see?</h3>
+<p dir="auto">Documentation for the new <code class="notranslate">globalLinearHDRHeadroom</code> property on the <code class="notranslate">CanvasCompositing</code> interface mixin (exposed on <code class="notranslate">CanvasRenderingContext2D</code> and <code class="notranslate">OffscreenCanvasRenderingContext2D</code>), plus the updated canvas tone mapping behavior:</p>
+<ul dir="auto">
+<li><code class="notranslate">globalLinearHDRHeadroom</code>: <code class="notranslate">unrestricted double</code>, default <code class="notranslate">1.0</code>, valid range <code class="notranslate">[1.0, Infinity]</code> (values that are <code class="notranslate">NaN</code> or less than <code class="notranslate">1.0</code> are ignored).</li>
+<li>Included in the canvas drawing state (affected by <code class="notranslate">save()</code>, <code class="notranslate">restore()</code>, and <code class="notranslate">reset()</code>), and ignored by <code class="notranslate">putImageData()</code>.</li>
+<li>Specifies the target linear HDR headroom used when tone mapping input images in the 2D drawing model (via the new "tone map an image" algorithm, covering ISO 21496-1 gain maps, SMPTE ST 2094-50 metadata, and ITU-R BT.2100 PQ/HLG images).</li>
+<li>Updates <code class="notranslate">CanvasToneMappingMode</code> (<code class="notranslate">"standard"</code> and <code class="notranslate">"extended"</code>) in terms of SMPTE ST 2094-50 <code class="notranslate">ColorVolumeTransform</code> metadata, capping <code class="notranslate">"extended"</code> at 6 stops (64× linear headroom).</li>
+</ul>
+<h3 dir="auto">Do you have any supporting links, references, or citations?</h3>
+<ul dir="auto">
+<li>HTML PR: <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3356225711" data-permission-text="Title is private" data-url="https://github.com/whatwg/html/issues/11597" data-hovercard-type="pull_request" data-hovercard-url="/whatwg/html/pull/11597/hovercard" href="https://github.com/whatwg/html/pull/11597">whatwg/html#11597</a></li>
+<li>HTML issues: <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="2950140663" data-permission-text="Title is private" data-url="https://github.com/whatwg/html/issues/11165" data-hovercard-type="issue" data-hovercard-url="/whatwg/html/issues/11165/hovercard" href="https://github.com/whatwg/html/issues/11165">whatwg/html#11165</a>, <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="1652808622" data-permission-text="Title is private" data-url="https://github.com/whatwg/html/issues/9112" data-hovercard-type="issue" data-hovercard-url="/whatwg/html/issues/9112/hovercard" href="https://github.com/whatwg/html/issues/9112">whatwg/html#9112</a></li>
+<li>Explainer: <a href="https://github.com/w3c-cg/ColorWeb-CG/blob/main/canvas-compositing-headroom.md">https://github.com/w3c-cg/ColorWeb-CG/blob/main/canvas-compositing-headroom.md</a></li>
+<li>WPT: <a href="https://github.com/web-platform-tests/wpt/tree/master/html/canvas/element/global-linear-hdr-headroom">https://github.com/web-platform-tests/wpt/tree/master/html/canvas/element/global-linear-hdr-headroom</a></li>
+<li>Chromium bug: <a href="https://issues.chromium.org/issues/428357629" rel="nofollow">https://issues.chromium.org/issues/428357629</a></li>
+<li>Standards positions: <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3356219958" data-permission-text="Title is private" data-url="https://github.com/mozilla/standards-positions/issues/1290" data-hovercard-type="issue" data-hovercard-url="/mozilla/standards-positions/issues/1290/hovercard" href="https://github.com/mozilla/standards-positions/issues/1290">mozilla/standards-positions#1290</a>, <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="3356214038" data-permission-text="Title is private" data-url="https://github.com/WebKit/standards-positions/issues/542" data-hovercard-type="issue" data-hovercard-url="/WebKit/standards-positions/issues/542/hovercard" href="https://github.com/WebKit/standards-positions/issues/542">WebKit/standards-positions#542</a></li>
+</ul>
+<h3 dir="auto">Do you have anything more you want to share?</h3>
+<p dir="auto">Filed per WHATWG HTML PR requirements.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[html] NavigateEvent.sourceElement should mention null for cross-origin initiators]]></title>
             <link>https://github.com/mdn/content/issues/46189</link>
