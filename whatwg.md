@@ -2,6 +2,8 @@
 
 [Issues filed on MDN Web Docs](https://github.com/mdn/content/issues) related to pages attached to technologies developed by WHATWG. [![RSS feed for WHATWG-relevant issues](https://www.w3.org/QA/2007/04/feed_icon)]([object Object].rss)
 
+* [\[fetch\] Response.type page is missing the "default" value](https://github.com/mdn/content/issues/47125) (2026-12-22T15:54:53Z)
+  
 * [\[html\] Document globalLinearHDRHeadroom on 2D canvas contexts](https://github.com/mdn/content/issues/47079) (2026-12-17T20:16:43Z)
   
 * [\[html\] NavigateEvent.sourceElement should mention null for cross-origin initiators](https://github.com/mdn/content/issues/46189) (2026-10-18T09:31:34Z)
