@@ -2,6 +2,8 @@
 
 [Issues filed on MDN Web Docs](https://github.com/mdn/content/issues) related to pages attached to technologies developed by W3C. [![RSS feed for W3C-relevant issues](https://www.w3.org/QA/2007/04/feed_icon)]([object Object].rss)
 
+* [\[webrtc\] Sexy ladies](https://github.com/mdn/content/issues/47132) (2026-12-24T00:07:55Z)
+  
 * [\[cookie-store\] CookieChangeEvent.changed should cross reference CookieStore/get for compat](https://github.com/mdn/content/issues/47074) (2026-12-17T06:50:48Z)
   
 * [\[clipboard-apis\] Async clipboard writing methods ought to mention user gestures](https://github.com/mdn/content/issues/47065) (2026-12-16T11:34:56Z)
