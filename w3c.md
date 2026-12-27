@@ -4,10 +4,6 @@
 
 * [\[WebCryptoAPI\] Several links have a label that doesn't match the page they open](https://github.com/mdn/content/issues/47148) (2026-12-27T07:19:29Z)
   
-* [\[contact-api\] 3 title question](https://github.com/mdn/content/issues/47144) (2026-12-26T09:04:12Z)
-  
-* [\[cookie-store\] CookieChangeEvent.changed should cross reference CookieStore/get for compat](https://github.com/mdn/content/issues/47074) (2026-12-17T06:50:48Z)
-  
 * [\[clipboard-apis\] Async clipboard writing methods ought to mention user gestures](https://github.com/mdn/content/issues/47065) (2026-12-16T11:34:56Z)
   
 * [\[CSP3\] CSPViolationReport: disposition lists "reporting" instead of "report", and one example has age as a string](https://github.com/mdn/content/issues/46962) (2026-12-09T16:48:40Z)
