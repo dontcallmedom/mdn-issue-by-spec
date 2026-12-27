@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>W3C Web Cryptography Working Group-relevant MDN issues</title>
+        <link>https://dontcallmedom.github.io/mdn-issue-by-spec/w3c_web_cryptography_working_group.rss</link>
+        <description>Issue filed on MDN Web Docs related to pages attached to technologies developed by W3C Web Cryptography Working Group</description>
+        <lastBuildDate>Sun, 27 Dec 2026 07:19:29 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[[WebCryptoAPI] Several links have a label that doesn't match the page they open]]></title>
+            <link>https://github.com/mdn/content/issues/47148</link>
+            <guid>https://github.com/mdn/content/issues/47148</guid>
+            <pubDate>Sun, 27 Dec 2026 07:19:29 GMT</pubDate>
+            <content:encoded><![CDATA[<h3 dir="auto">MDN URL</h3>
+<p dir="auto"><a href="https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/exportKey" rel="nofollow">https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/exportKey</a></p>
+<h3 dir="auto">What specific section or headline is this issue about?</h3>
+<p dir="auto"><em>No response</em></p>
+<h3 dir="auto">What information was incorrect, unhelpful, or incomplete?</h3>
+<p dir="auto">Some links name one thing and open another:</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Page</th>
+<th>Label</th>
+<th>Opens</th>
+<th>Should open</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SubtleCrypto.exportKey()</td>
+<td><code class="notranslate">SubtleCrypto.wrapKey()</code></td>
+<td>importKey</td>
+<td>wrapKey</td>
+</tr>
+<tr>
+<td>SVGStyleElement</td>
+<td><code class="notranslate">&lt;textarea&gt;</code></td>
+<td>button</td>
+<td>textarea</td>
+</tr>
+<tr>
+<td>Firefox user agent string reference</td>
+<td><code class="notranslate">navigator.userAgent</code></td>
+<td>Window.navigator</td>
+<td>Navigator.userAgent</td>
+</tr>
+<tr>
+<td>Array.prototype.reduce()</td>
+<td><code class="notranslate">findIndex()</code></td>
+<td>find</td>
+<td>findIndex</td>
+</tr>
+<tr>
+<td>Temporal.PlainTime.from()</td>
+<td><code class="notranslate">PlainDateTime.prototype.toPlainTime()</code></td>
+<td>toPlainDate</td>
+<td>toPlainTime</td>
+</tr>
+<tr>
+<td>Temporal.PlainTime.from()</td>
+<td><code class="notranslate">ZonedDateTime.prototype.toPlainTime()</code></td>
+<td>toPlainDate</td>
+<td>toPlainTime</td>
+</tr>
+<tr>
+<td>RTCInboundRtpStreamStats.packetsReceived</td>
+<td><code class="notranslate">packetsDiscarded</code></td>
+<td>packetsLost</td>
+<td>packetsDiscarded</td>
+</tr>
+<tr>
+<td>RTCRtpReceiver.jitterBufferTarget</td>
+<td><code class="notranslate">jitterBufferMinimumDelay</code></td>
+<td>jitterBufferTargetDelay</td>
+<td>jitterBufferMinimumDelay</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">On these pages the link is right but the name shown is wrong:</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Page</th>
+<th>Shown</th>
+<th>Should be</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PannerNode.positionX, positionY, positionZ</td>
+<td><code class="notranslate">codeOuterGain</code></td>
+<td><code class="notranslate">coneOuterGain</code></td>
+</tr>
+<tr>
+<td>XRWebGLLayer.antialias</td>
+<td><code class="notranslate">getContentAttributes()</code></td>
+<td><code class="notranslate">getContextAttributes()</code></td>
+</tr>
+<tr>
+<td>XRWebGLLayer.ignoreDepthValues</td>
+<td><code class="notranslate">framebuffer</code></td>
+<td><code class="notranslate">framebufferHeight</code></td>
+</tr>
+<tr>
+<td>WebTransportReceiveStream</td>
+<td><code class="notranslate">incomingUnidirectionalStream</code></td>
+<td><code class="notranslate">incomingUnidirectionalStreams</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h3 dir="auto">What did you expect to see?</h3>
+<p dir="auto">Labels and links that match. I have a fix ready (14 small edits in 13 files) and can open a PR if you agree.</p>
+<h3 dir="auto">Do you have any supporting links, references, or citations?</h3>
+<p dir="auto"><em>No response</em></p>
+<h3 dir="auto">Do you have anything more you want to share?</h3>
+<p dir="auto">An AI assistant (Claude) found these with a script and helped draft this report. I checked each one on MDN before posting.</p>
+<h3 dir="auto">MDN metadata</h3>
+<p dir="auto"><em>No response</em></p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

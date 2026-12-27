@@ -2,6 +2,8 @@
 
 [Issues filed on MDN Web Docs](https://github.com/mdn/content/issues) related to pages attached to technologies developed by W3C. [![RSS feed for W3C-relevant issues](https://www.w3.org/QA/2007/04/feed_icon)]([object Object].rss)
 
+* [\[WebCryptoAPI\] Several links have a label that doesn't match the page they open](https://github.com/mdn/content/issues/47148) (2026-12-27T07:19:29Z)
+  
 * [\[contact-api\] 3 title question](https://github.com/mdn/content/issues/47144) (2026-12-26T09:04:12Z)
   
 * [\[cookie-store\] CookieChangeEvent.changed should cross reference CookieStore/get for compat](https://github.com/mdn/content/issues/47074) (2026-12-17T06:50:48Z)
