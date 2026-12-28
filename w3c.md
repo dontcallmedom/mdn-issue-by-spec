@@ -8,8 +8,6 @@
   
 * [\[CSP3\] CSPViolationReport: disposition lists "reporting" instead of "report", and one example has age as a string](https://github.com/mdn/content/issues/46962) (2026-12-09T16:48:40Z)
   
-* [\[css-typed-om-2\] CSSImageValue: gradients don't become CSSImageValue in any browser](https://github.com/mdn/content/issues/46893) (2026-12-07T05:18:09Z)
-  
 * [\[uievents\] \[WebAPI\] Pages don't receive Mouse 4](https://github.com/mdn/content/issues/46655) (2026-11-23T11:59:16Z)
   
 * [\[webrtc-stats, webrtc\] Some RTC pages reference missing BCD identifiers](https://github.com/mdn/content/issues/46383) (2026-11-05T12:07:08Z)
