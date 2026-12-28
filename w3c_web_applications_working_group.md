@@ -4,8 +4,6 @@
 
 * [\[clipboard-apis\] Async clipboard writing methods ought to mention user gestures](https://github.com/mdn/content/issues/47065) (2026-12-16T11:34:56Z)
   
-* [\[gamepad, gamepad-extensions\] \[WebAPI\] Deprecate nonstandard gamepad attributes](https://github.com/mdn/content/issues/46660) (2026-11-23T11:59:48Z)
-  
 * [\[uievents\] \[WebAPI\] Pages don't receive Mouse 4](https://github.com/mdn/content/issues/46655) (2026-11-23T11:59:16Z)
   
 * [\[cssom-view-1, dom, pointerevents3, pointerlock-2, fullscreen, DOM-Parsing\] Refine short-title of WebAPI event pages](https://github.com/mdn/content/issues/43568) (2026-03-24T16:11:53Z)
