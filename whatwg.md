@@ -2,6 +2,8 @@
 
 [Issues filed on MDN Web Docs](https://github.com/mdn/content/issues) related to pages attached to technologies developed by WHATWG. [![RSS feed for WHATWG-relevant issues](https://www.w3.org/QA/2007/04/feed_icon)]([object Object].rss)
 
+* [\[html\] Docs request: Mention browser context menu behavior on \<a\> elements with href](https://github.com/mdn/content/issues/47174) (2026-12-29T19:22:24Z)
+  
 * [\[html\] Document globalLinearHDRHeadroom on 2D canvas contexts](https://github.com/mdn/content/issues/47079) (2026-12-17T20:16:43Z)
   
 * [\[html\] NavigateEvent.sourceElement should mention null for cross-origin initiators](https://github.com/mdn/content/issues/46189) (2026-10-18T09:31:34Z)
