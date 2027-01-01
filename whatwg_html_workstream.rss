@@ -4,10 +4,28 @@
         <title>WHATWG HTML Workstream-relevant MDN issues</title>
         <link>https://dontcallmedom.github.io/mdn-issue-by-spec/whatwg_html_workstream.rss</link>
         <description>Issue filed on MDN Web Docs related to pages attached to technologies developed by WHATWG HTML Workstream</description>
-        <lastBuildDate>Tue, 29 Dec 2026 19:22:24 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 16:25:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[[html] Reset button in the document.cookie example throws an error]]></title>
+            <link>https://github.com/mdn/content/issues/47203</link>
+            <guid>https://github.com/mdn/content/issues/47203</guid>
+            <pubDate>Fri, 01 Jan 2027 16:25:53 GMT</pubDate>
+            <content:encoded><![CDATA[<h3 dir="auto">MDN URL</h3>
+<p dir="auto"><a href="https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie" rel="nofollow">https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie</a></p>
+<h3 dir="auto">What specific section or headline is this issue about?</h3>
+<p dir="auto">Example 4: Reset the previous cookie</p>
+<h3 dir="auto">What information was incorrect, unhelpful, or incomplete?</h3>
+<p dir="auto">On the <code class="notranslate">Document: cookie</code> page, the Reset button in Example 4 ("Reset the previous cookie") doesn't show its message. The code looks for an element with the ID <code class="notranslate">reset-once</code>, which doesn't exist, so it throws an error.</p>
+<h3 dir="auto">What did you expect to see?</h3>
+<p dir="auto">The example should show "&gt; Reset!" after clicking the button.</p>
+<h3 dir="auto">Do you have any supporting links, references, or citations?</h3>
+<p dir="auto"><em>No response</em></p>
+<h3 dir="auto">Do you have anything more you want to share?</h3>
+<p dir="auto">Removing that line fixes it, because <code class="notranslate">output</code> is already defined above. I can open a PR for this.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[html] Docs request: Mention browser context menu behavior on <a> elements with href]]></title>
             <link>https://github.com/mdn/content/issues/47174</link>

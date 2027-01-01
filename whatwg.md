@@ -2,6 +2,8 @@
 
 [Issues filed on MDN Web Docs](https://github.com/mdn/content/issues) related to pages attached to technologies developed by WHATWG. [![RSS feed for WHATWG-relevant issues](https://www.w3.org/QA/2007/04/feed_icon)]([object Object].rss)
 
+* [\[html\] Reset button in the document.cookie example throws an error](https://github.com/mdn/content/issues/47203) (2027-01-01T16:25:53Z)
+  
 * [\[html\] Docs request: Mention browser context menu behavior on \<a\> elements with href](https://github.com/mdn/content/issues/47174) (2026-12-29T19:22:24Z)
   
 * [\[html\] Document globalLinearHDRHeadroom on 2D canvas contexts](https://github.com/mdn/content/issues/47079) (2026-12-17T20:16:43Z)
