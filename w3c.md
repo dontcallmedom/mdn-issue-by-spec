@@ -2,6 +2,8 @@
 
 [Issues filed on MDN Web Docs](https://github.com/mdn/content/issues) related to pages attached to technologies developed by W3C. [![RSS feed for W3C-relevant issues](https://www.w3.org/QA/2007/04/feed_icon)]([object Object].rss)
 
+* [\[SVG11\] HTMLImageElement.crossOrigin: live sample is empty](https://github.com/mdn/content/issues/47216) (2027-01-02T14:11:53Z)
+  
 * [\[WebCryptoAPI\] Several links have a label that doesn't match the page they open](https://github.com/mdn/content/issues/47148) (2026-12-27T07:19:29Z)
   
 * [\[clipboard-apis\] Async clipboard writing methods ought to mention user gestures](https://github.com/mdn/content/issues/47065) (2026-12-16T11:34:56Z)
